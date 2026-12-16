@@ -1,0 +1,24 @@
+/* Estilos personalizados para QATU.PE */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.banner-principal {
+  min-height: 400px;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url('https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+}
+
+.producto-box img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.producto-box {
+  transition: transform 0.25s ease;
+}
+
+.producto-box:hover {
+  transform: translateY(-5px);
+}
